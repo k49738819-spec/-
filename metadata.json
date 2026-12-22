@@ -1,0 +1,6 @@
+{
+  "name": "TRADING KEY — مفتاح تداول",
+  "description": "تطبيق احترافي لتحليل الأسواق المالية باللغة العربية مع رسوم TradingView الحية وتحليل صور الشارت بالذكاء الاصطناعي وحاسبة إدارة المخاطر المتوافقة مع XM.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
